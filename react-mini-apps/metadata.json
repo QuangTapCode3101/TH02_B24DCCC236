@@ -1,0 +1,5 @@
+{
+  "name": "React Mini Apps",
+  "description": "A collection of three mini-applications: a weather app, a student list, and a news feed, built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
